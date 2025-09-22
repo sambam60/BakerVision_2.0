@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>BakerVision needs camera access to track your hand gestures and control your mouse cursor.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>BakerVision may use microphone access for audio feedback during hand gesture recognition.</string>
+</dict>
+</plist>
